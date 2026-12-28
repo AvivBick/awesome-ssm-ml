@@ -51,6 +51,7 @@
 8. [Mamba No. 5 (A Little Bit Of...)](https://jameschen.io/jekyll/update/2024/02/12/mamba.html)
 9. [Mamba: SSM, Theory, and Implementation in Keras and TensorFlow](https://medium.com/towards-data-science/mamba-ssm-theory-and-implementation-in-keras-and-tensorflow-32d6d4b32546)
 10. [State Space Duality (Mamba-2) Blog Series](https://goombalab.github.io/blog/2024/mamba2-part1-model/)
+11. [Mamba and State Space Models Instead of Attention](https://modelsofmind.com/blog/2026/transformer-architectures-10-mamba/) [[code]](https://github.com/mlsamurai/transformer-architectures)
 
 ### Videos
 1. [Efficiently Modeling Long Sequences with Structured State Spaces](https://www.youtube.com/watch?v=luCBXCErkCs)
